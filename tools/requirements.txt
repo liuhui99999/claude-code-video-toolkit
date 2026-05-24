@@ -13,3 +13,7 @@ Pillow>=10.0
 # short-form ad spots, lower thirds, and data-driven scenes
 moviepy>=2.0
 matplotlib>=3.7
+
+# Chinese subtitle generation — openai-whisper for speech-to-text
+# Used by tools/caption_zh.py for automatic Chinese captions
+openai-whisper>=20240930

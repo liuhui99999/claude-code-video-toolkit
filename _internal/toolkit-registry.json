@@ -163,6 +163,13 @@
       "created": "2025-12-28",
       "updated": "2025-12-28"
     },
+    "localize": {
+      "path": ".claude/commands/localize.md",
+      "description": "Localize video speech between languages (extract, transcribe, translate, TTS, replace)",
+      "status": "beta",
+      "created": "2026-05-22",
+      "updated": "2026-05-22"
+    },
     "voice-clone": {
       "path": ".claude/commands/voice-clone.md",
       "description": "Record, test, and save a cloned voice to a brand profile",
@@ -258,6 +265,14 @@
       "status": "beta",
       "created": "2025-12-28",
       "updated": "2025-12-28"
+    },
+    "localize": {
+      "path": "tools/localize.py",
+      "description": "Video localization — extract audio, transcribe, translate, TTS in target language, replace",
+      "usage": "python tools/localize.py -i video_cn.mp4 -o video_en.mp4",
+      "status": "beta",
+      "created": "2026-05-22",
+      "updated": "2026-05-22"
     },
     "addmusic": {
       "path": "tools/addmusic.py",
